@@ -55,3 +55,18 @@ Le design doit être :
 
 - GitHub Pages : à ajouter
 - Netlify : à ajouter
+
+## Prompt exact utilisé
+
+"Je dois réaliser un projet HTML/CSS qui sera généré à partir d'une IA. Ce projet sera une première page web avec un thème libre (portefolio, restaurant, évènement, ...).
+Je vais choisir un portefolio simple d'une gymnaste.  
+Ce projet devra avoir un design simple, fonctionnelle et responsive. Il devra y avoir un dossier prompt à la racine du projet et un fichier IA_prompt.md contenant le prompt utilisé qui devra être documenté.
+Il faut également ajouter le prompt dans le README.md du projet.
+Dans le README.md il doit y avoir :
+Nom du projet + courte description
+Objectif du challenge / client (PixelNova)
+Instructions d’installation locale (Live Server, etc.)
+Technologies utilisées (HTML, CSS, IA…)
+Prompt IA utilisé (copié-collé ou résumé)
+Liens utiles (GitHub Pages / Netlify)
+Il faut que l'IA me donne le code HTML et le CSS."
